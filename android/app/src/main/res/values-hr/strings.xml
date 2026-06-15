@@ -219,6 +219,18 @@
     <string name="pref_map_3d_buildings_title">3D zgrade</string>
     <!-- A message in Settings/Preferences explaining why is it not possible to enable 3D buildings when max power saving mode is enabled -->
     <string name="pref_map_3d_buildings_disabled_summary">3D zgrade su deaktivirane u modusu štednje energije</string>
+    <!-- Settings: title of the custom raster background map tiles screen -->
+    <string name="pref_bg_tiles_title">Pozadinske pločice karte</string>
+    <!-- Settings «Background Map tiles»: switch that turns the custom tiles layer on/off -->
+    <string name="pref_bg_tiles_enable_title">Prikaži prilagođene pločice</string>
+    <!-- Settings «Background Map tiles»: title of the tile source URL input field -->
+    <string name="pref_bg_tiles_url_title">URL pločica</string>
+    <!-- Settings «Background Map tiles»: title of the on-disk tile cache size limit (in megabytes) -->
+    <string name="pref_bg_tiles_size_title">Veličina predmemorije (MB)</string>
+    <!-- Settings «Background Map tiles»: opacity of vector area objects drawn over the imagery (0% hides them) -->
+    <string name="pref_bg_tiles_opacity_title">Neprozirnost površinskih objekata</string>
+    <!-- Settings «Background Map tiles»: legal note that the user is responsible for the custom tile source they configure -->
+    <string name="pref_bg_tiles_disclaimer">Izvore prilagođenih pločica pružate vi. Koristite samo usluge kojima smijete pristupati. Vi ste odgovorni za pripisivanje, uvjete licence, API ključeve, kvote i ograničenja korištenja.</string>
     <!-- Settings «Route» category: «Tts enabled» title -->
     <string name="pref_tts_enable_title">Glasovne upute</string>
     <!-- Settings «Route» category: «Tts announce street names» title -->

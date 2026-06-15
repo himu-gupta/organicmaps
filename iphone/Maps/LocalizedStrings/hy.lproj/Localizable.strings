@@ -218,6 +218,27 @@
 /* A message in Settings/Preferences explaining why is it not possible to enable 3D buildings when max power saving mode is enabled */
 "pref_map_3d_buildings_disabled_summary" = "3D շենքերն անջատված են էներգախնայողության ռեժիմում";
 
+/* Settings: title of the custom raster background map tiles screen */
+"pref_bg_tiles_title" = "Ֆոնի քարտեզի սալիկներ";
+
+/* Settings «Background Map tiles»: switch that turns the custom tiles layer on/off */
+"pref_bg_tiles_enable_title" = "Ցույց տալ հատուկ սալիկները";
+
+/* Settings «Background Map tiles»: title of the tile source URL input field */
+"pref_bg_tiles_url_title" = "Սալիկի URL";
+
+/* Settings «Background Map tiles»: example placeholder shown in the empty tile URL field */
+"pref_bg_tiles_url_hint" = "https://xxx.yyy/{z}/{x}/{y}.png";
+
+/* Settings «Background Map tiles»: title of the on-disk tile cache size limit (in megabytes) */
+"pref_bg_tiles_size_title" = "Քեշի չափը (ՄԲ)";
+
+/* Settings «Background Map tiles»: opacity of vector area objects drawn over the imagery (0% hides them) */
+"pref_bg_tiles_opacity_title" = "Մակերեսային օբյեկտների անթափանցիկություն";
+
+/* Settings «Background Map tiles»: legal note that the user is responsible for the custom tile source they configure */
+"pref_bg_tiles_disclaimer" = "Հատուկ սալիկների աղբյուրները տրամադրում եք դուք։ Օգտագործեք միայն այն ծառայությունները, որոնց հասանելիության թույլտվություն ունեք։ Դուք պատասխանատու եք հղման, արտոնագրի պայմանների, API բանալիների, քվոտաների և օգտագործման սահմանափակումների համար։";
+
 /* Settings «Route» category: «Tts enabled» title */
 "pref_tts_enable_title" = "Ձայնային հրահանգներ";
 

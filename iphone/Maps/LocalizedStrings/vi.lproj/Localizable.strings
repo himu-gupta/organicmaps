@@ -218,6 +218,27 @@
 /* A message in Settings/Preferences explaining why is it not possible to enable 3D buildings when max power saving mode is enabled */
 "pref_map_3d_buildings_disabled_summary" = "Tòa nhà 3D bị tắt ở chế độ tiết kiệm năng lượng";
 
+/* Settings: title of the custom raster background map tiles screen */
+"pref_bg_tiles_title" = "Ô bản đồ nền";
+
+/* Settings «Background Map tiles»: switch that turns the custom tiles layer on/off */
+"pref_bg_tiles_enable_title" = "Hiển thị ô tùy chỉnh";
+
+/* Settings «Background Map tiles»: title of the tile source URL input field */
+"pref_bg_tiles_url_title" = "URL của ô";
+
+/* Settings «Background Map tiles»: example placeholder shown in the empty tile URL field */
+"pref_bg_tiles_url_hint" = "https://xxx.yyy/{z}/{x}/{y}.png";
+
+/* Settings «Background Map tiles»: title of the on-disk tile cache size limit (in megabytes) */
+"pref_bg_tiles_size_title" = "Kích thước bộ nhớ đệm (MB)";
+
+/* Settings «Background Map tiles»: opacity of vector area objects drawn over the imagery (0% hides them) */
+"pref_bg_tiles_opacity_title" = "Độ mờ đục của đối tượng vùng";
+
+/* Settings «Background Map tiles»: legal note that the user is responsible for the custom tile source they configure */
+"pref_bg_tiles_disclaimer" = "Nguồn ô tùy chỉnh do bạn cung cấp. Chỉ sử dụng các dịch vụ mà bạn được phép truy cập. Bạn chịu trách nhiệm về việc ghi công, điều khoản giấy phép, khóa API, hạn ngạch và giới hạn sử dụng.";
+
 /* Settings «Route» category: «Tts enabled» title */
 "pref_tts_enable_title" = "Hướng dẫn bằng Giọng nói";
 

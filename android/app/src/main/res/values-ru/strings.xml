@@ -219,6 +219,18 @@
     <string name="pref_map_3d_buildings_title">3D здания</string>
     <!-- A message in Settings/Preferences explaining why is it not possible to enable 3D buildings when max power saving mode is enabled -->
     <string name="pref_map_3d_buildings_disabled_summary">3D-здания отключаются в режиме энергосбережения</string>
+    <!-- Settings: title of the custom raster background map tiles screen -->
+    <string name="pref_bg_tiles_title">Фоновые тайлы карты</string>
+    <!-- Settings «Background Map tiles»: switch that turns the custom tiles layer on/off -->
+    <string name="pref_bg_tiles_enable_title">Показывать свои тайлы</string>
+    <!-- Settings «Background Map tiles»: title of the tile source URL input field -->
+    <string name="pref_bg_tiles_url_title">URL тайлов</string>
+    <!-- Settings «Background Map tiles»: title of the on-disk tile cache size limit (in megabytes) -->
+    <string name="pref_bg_tiles_size_title">Размер кэша (МБ)</string>
+    <!-- Settings «Background Map tiles»: opacity of vector area objects drawn over the imagery (0% hides them) -->
+    <string name="pref_bg_tiles_opacity_title">Непрозрачность площадных объектов</string>
+    <!-- Settings «Background Map tiles»: legal note that the user is responsible for the custom tile source they configure -->
+    <string name="pref_bg_tiles_disclaimer">Источники пользовательских тайлов предоставляете вы. Используйте только сервисы, к которым у вас есть доступ. Вы несёте ответственность за указание авторства, условия лицензии, API-ключи, квоты и ограничения использования.</string>
     <!-- Settings «Route» category: «Tts enabled» title -->
     <string name="pref_tts_enable_title">Голосовые инструкции</string>
     <!-- Settings «Route» category: «Tts announce street names» title -->
